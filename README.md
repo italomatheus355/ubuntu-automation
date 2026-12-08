@@ -1,26 +1,44 @@
 # Ubuntu Automation
 
-Ferramenta modular em **Bash** para automatizar tarefas administrativas e rotinas de manutenção em ambientes Ubuntu/Linux, com interface de terminal baseada em Dialog.
+Ferramenta modular desenvolvida em **Bash** para automatizar tarefas administrativas e rotinas de manutenção em ambientes Ubuntu/Linux, por meio de uma interface interativa de terminal baseada em **Dialog**.
 
-## Objetivo
+O projeto reúne operações recorrentes de administração de estações Linux em um menu organizado por módulos, buscando reduzir tarefas manuais, padronizar procedimentos e facilitar a execução das rotinas técnicas.
 
-Centralizar procedimentos recorrentes em uma estrutura organizada, reduzir tarefas manuais e tornar a execução das rotinas mais consistente e documentável.
+## Demonstração
 
-## Recursos
+As capturas abaixo apresentam a interface real do projeto. As imagens serão exibidas assim que os arquivos correspondentes forem adicionados à pasta `docs/screenshots/`.
 
-- Menu interativo em terminal com Dialog.
-- Organização modular por funcionalidades.
-- Registro de logs.
-- Diagnóstico básico do ambiente.
-- Rotinas de atualização e manutenção de pacotes.
-- Ferramentas de limpeza e reparo de pacotes.
+| Menu principal | Gerenciamento de domínio |
+|---|---|
+| ![Menu principal](docs/screenshots/menu-inicial.png) | ![Gerenciamento de domínio](docs/screenshots/gerenciamento-dominio.webp) |
+
+| Seleção de distrito/proxy | Política de dispositivos USB |
+|---|---|
+| ![Seleção de distrito](docs/screenshots/selecao-distrito.webp) | ![Política USB](docs/screenshots/gerenciamento-usb.webp) |
+
+| Configuração da estação |
+|---|
+| ![Configuração da estação](docs/screenshots/configuracao-proxy.webp) |
+
+## Funcionalidades
+
+- Interface interativa em terminal utilizando Dialog.
+- Organização modular das rotinas administrativas.
+- Gerenciamento de domínio.
+- Configuração de estações Linux.
+- Seleção de repositórios e configurações de proxy.
+- Gerenciamento de políticas para dispositivos USB.
+- Rotinas de atualização e manutenção do sistema.
+- Registro de logs e apoio ao diagnóstico do ambiente.
+
+> A disponibilidade de cada rotina depende dos módulos e das configurações presentes na versão instalada.
 
 ## Tecnologias
 
-- Bash / Shell Script
-- Ubuntu / Linux
-- Dialog
-- APT e utilitários padrão do sistema
+- **Bash / Shell Script**
+- **Ubuntu / Linux**
+- **Dialog**
+- **APT** e utilitários nativos do sistema
 
 ## Estrutura do projeto
 
@@ -31,45 +49,54 @@ ubuntu-automation/
 ├── lib/
 ├── modules/
 ├── config/
-├── logs/
 ├── resources/
+├── logs/
 └── docs/
+    └── screenshots/
 ```
 
 ## Requisitos
 
-- Sistema Ubuntu/Linux com APT.
-- Permissão administrativa para instalar dependências e executar tarefas de manutenção.
-- Dialog e utilitários básicos — o instalador verifica e instala os pacotes necessários por meio do APT.
+- Distribuição Ubuntu/Linux com gerenciador de pacotes APT.
+- Permissões administrativas para executar operações que alterem configurações do sistema.
+- Dependências de terminal utilizadas pelos módulos. O instalador prepara as dependências previstas no projeto.
 
-## Instalação e execução
+## Instalação
 
-Clone o repositório e execute:
+Clone o repositório:
 
 ```bash
 git clone https://github.com/italomatheus355/ubuntu-automation.git
 cd ubuntu-automation
+```
+
+Dê permissão de execução ao instalador e execute-o:
+
+```bash
 chmod +x install.sh
 sudo ./install.sh
 ```
 
-O instalador prepara as dependências e inicia o menu principal.
+Consulte os módulos e as orientações do projeto antes de executar operações administrativas em uma estação de produção.
 
 ## Competências demonstradas
 
-- Automação de tarefas administrativas com Shell Script.
-- Organização modular de código.
-- Administração de sistemas Linux.
-- Uso de logs e diagnóstico para apoiar a manutenção.
-- Criação de ferramentas interativas para terminal.
+- Desenvolvimento de automações com Shell Script.
+- Modularização e organização de código.
+- Administração de ambientes Linux.
+- Construção de interfaces interativas em terminal.
+- Automatização de tarefas operacionais e de manutenção.
+- Uso de controle de versão com Git e GitHub.
 
-## Segurança
+## Segurança e uso responsável
 
-Revise os módulos antes de executar em ambientes importantes. O uso de privilégios administrativos deve ser restrito às operações que realmente precisam deles. Não armazene senhas, tokens, chaves privadas ou informações internas no repositório.
+Este projeto foi desenvolvido para apoiar atividades administrativas em ambientes Linux. Antes da execução, revise os scripts e confirme se as operações são adequadas ao ambiente de destino. Utilize privilégios administrativos somente quando necessários.
+
+Não publique senhas, tokens, chaves privadas, endereços internos, nomes de unidades, identificadores de equipamentos ou quaisquer outros dados operacionais sensíveis. As capturas de tela devem estar sanitizadas antes de serem adicionadas ao repositório público.
 
 ## Autor
 
 **Italo Matheus**  
-Desenvolvimento de Software · Automação e Infraestrutura
+Desenvolvimento de Software | Automação com Shell Script | Administração Linux
 
-[GitHub](https://github.com/italomatheus355)
+[GitHub](https://github.com/italomatheus355) · [Repositório](https://github.com/italomatheus355/ubuntu-automation)
