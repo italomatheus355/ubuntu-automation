@@ -1,21 +1,22 @@
 # Capturas de tela — Ubuntu Automation
 
-Coloque nesta pasta capturas de tela do funcionamento do Ubuntu Automation para exibição no README principal.
+As imagens abaixo demonstram partes da interface interativa do projeto. As capturas foram anonimizadas para apresentação pública: identificadores de máquina, usuário, caminhos locais e referências institucionais foram removidos ou generalizados.
 
-## Sugestões de arquivos
+## Galeria
 
-Use estes nomes para manter a galeria organizada:
+### Menu principal
+![Menu principal](01-menu-inicial.jpg)
 
-- `menu-principal.png` — menu interativo do script;
-- `diagnostico.png` — exemplo de diagnóstico do ambiente;
-- `atualizacao.png` — rotina de atualização de pacotes;
-- `gerenciamento-servicos.png` — exemplo de gerenciamento de serviços;
-- `logs.png` — exemplo de registro ou consulta de logs.
+### Gerenciamento de domínio
+![Gerenciamento de domínio](02-gerenciamento-dominio.jpg)
 
-As imagens são opcionais. Envie somente as telas que desejar divulgar.
+### Seleção de repositório/região
+![Seleção de repositório](03-selecao-repositorio.jpg)
 
-## Antes de publicar
+### Política de dispositivos USB
+![Política USB](04-politica-usb.jpg)
 
-Este repositório é público. Revise as capturas e oculte dados pessoais, nomes de usuários, endereços IP, hostnames, domínios, caminhos internos, nomes de organizações, endereços de servidores, tokens, chaves, credenciais e qualquer informação operacional ou institucional. Prefira exemplos reproduzidos em uma máquina de teste com dados fictícios.
+### Seleção de proxy
+![Seleção de proxy](05-selecao-proxy.jpg)
 
-Não publique telas de ambientes institucionais ou militares sem autorização.
+> Observação: as telas são registros de uma execução em ambiente de demonstração. Não representam credenciais, endereços ou configurações para reprodução em outros ambientes.
